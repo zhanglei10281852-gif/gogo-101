@@ -1,0 +1,8 @@
+# x^3 - 2x, roots at -sqrt2, 0 and sqrt2
+0,-2,0,1
+# (x-1)(x-2)(x-3)
+-6,11,-6,1
+# (x-1)^2, a repeated root
+1,-2,1
+# x^2 + 1, no real root
+1,0,1
