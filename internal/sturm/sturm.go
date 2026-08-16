@@ -142,14 +142,12 @@ func (p Poly) EvalDual(x dual.Number) dual.Number {
 	return total
 }
 
-// Derivative returns the derivative polynomial. The coefficients move down one
-// place, so the storage of the polynomial already has room for the result and no
-// second allocation is needed.
+// Derivative returns the derivative polynomial.
 func (p Poly) Derivative() Poly {
 	if len(p) < 2 {
 		return Poly{0}
 	}
-	out := p[1:]
+	out := make(Poly, len(p)-1)
 	for index := 1; index < len(p); index++ {
 		out[index-1] = p[index] * float64(index)
 	}
